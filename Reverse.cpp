@@ -16,7 +16,7 @@ int reverse(int n, int rev)
 
 int main()
 {
-    int n;
+    int  n;
     int res;
     cout<<"Enter any number: ";
     cin>>n;

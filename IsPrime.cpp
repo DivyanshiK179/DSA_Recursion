@@ -5,16 +5,15 @@ using namespace std;
 
 int prime(int n,int i)
 {
-    if(i>=n)
+    if(i==n)
     {
-        return 1;
+        return 0;
     }
     if(n%i==0)
     {
         return 1;
     }
-    prime(n,i+1);
-    return 0;
+    return prime(n,i+1);
 }
 
 int main()
@@ -22,6 +21,11 @@ int main()
     int n, i=2, res;
     cout<<"Enter any number: ";
     cin>>n;
+    if(n<=1)
+    {
+        cout<<"Not a prime number.";
+        return 0;
+    }
     res=prime(n,i);
     if(res==0)
     {
@@ -31,5 +35,5 @@ int main()
     {
         cout<<"Not a prime number";
     }
-
+    return 0;
 }
